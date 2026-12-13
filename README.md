@@ -1,4 +1,4 @@
-# 小昔涟 · Live2D 桌宠（dsh-plugin-cyrene-live2d **v0.3.2**）
+# 小昔涟 · Live2D 桌宠（dsh-plugin-cyrene-live2d **v0.3.3**）
 
 > **仅支持 Windows。** 需要 DSH `>=0.2.1-rc.1 <0.4.0-0`，Node `>=18`（用 DSH 自带的 node 即可，不需要单独装）。
 
