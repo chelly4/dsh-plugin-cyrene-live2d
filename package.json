@@ -1,6 +1,6 @@
 {
     "name":  "dsh-plugin-cyrene-live2d",
-    "version":  "0.3.1",
+    "version":  "0.3.2",
     "description":  "在 DSH Web GUI 里挂一只昔涟（Live2D 桌宠 + 粉白主题 + 欢迎页立绘 + 定时提醒）",
     "type":  "module",
     "main":  "lib/index.js",
@@ -38,7 +38,7 @@
               ],
     "engines":  {
                     "node":  "\u003e=18",
-                    "dsh":  "\u003e=0.2.1-rc.1 \u003c0.3.0-0"
+                    "dsh":  "\u003e=0.2.1-rc.1 \u003c0.4.0-0"
                 },
     "dsh":  {
                 "bundle":  {

@@ -1,6 +1,6 @@
-# 小昔涟 · Live2D 桌宠（dsh-plugin-cyrene-live2d **v0.3.1**）
+# 小昔涟 · Live2D 桌宠（dsh-plugin-cyrene-live2d **v0.3.2**）
 
-> **仅支持 Windows。** 需要 DSH `>=0.2.1-rc.1 <0.3.0-0`，Node `>=18`（用 DSH 自带的 node 即可，不需要单独装）。
+> **仅支持 Windows。** 需要 DSH `>=0.2.1-rc.1 <0.4.0-0`，Node `>=18`（用 DSH 自带的 node 即可，不需要单独装）。
 
 在 DeepSeek Harness 的 Web GUI 里挂一只昔涟：Live2D 桌宠（点她 / 摸头 / 拖动 / 右键菜单）、
 整页主题（三套配色 / 线稿水印 / 开屏 / 首屏封面）、**人设与世界书注入**、
